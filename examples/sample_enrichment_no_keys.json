@@ -1,0 +1,100 @@
+{
+  "project": "ioc-enrichment-automation-pipeline",
+  "generated_at_utc": "2026-12-07T17:41:14Z",
+  "indicator_count": 5,
+  "provider_lookup_count": 0,
+  "provider_error_count": 0,
+  "results": [
+    {
+      "indicator": "198[.]51[.]100[.]10",
+      "ioc_type": "ipv4",
+      "provider_results": [
+        {
+          "provider": "VirusTotal",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "Shodan",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "AbuseIPDB",
+          "status": "not_applicable_private_ip"
+        }
+      ]
+    },
+    {
+      "indicator": "203[.]0[.]113[.]25",
+      "ioc_type": "ipv4",
+      "provider_results": [
+        {
+          "provider": "VirusTotal",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "Shodan",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "AbuseIPDB",
+          "status": "not_applicable_private_ip"
+        }
+      ]
+    },
+    {
+      "indicator": "example[.]com",
+      "ioc_type": "domain",
+      "provider_results": [
+        {
+          "provider": "VirusTotal",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "Shodan",
+          "status": "not_applicable"
+        },
+        {
+          "provider": "AbuseIPDB",
+          "status": "not_applicable"
+        }
+      ]
+    },
+    {
+      "indicator": "hxxps://example[.]com/login",
+      "ioc_type": "url",
+      "provider_results": [
+        {
+          "provider": "VirusTotal",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "Shodan",
+          "status": "not_applicable"
+        },
+        {
+          "provider": "AbuseIPDB",
+          "status": "not_applicable"
+        }
+      ]
+    },
+    {
+      "indicator": "00000000000000000000000000000000",
+      "ioc_type": "md5",
+      "provider_results": [
+        {
+          "provider": "VirusTotal",
+          "status": "skipped_missing_api_key"
+        },
+        {
+          "provider": "Shodan",
+          "status": "not_applicable"
+        },
+        {
+          "provider": "AbuseIPDB",
+          "status": "not_applicable"
+        }
+      ]
+    }
+  ],
+  "disclaimer": "Enrichment only. No scanning, exploitation, or remediation actions were performed. No live provider lookups were made in this example."
+}
